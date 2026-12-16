@@ -1,6 +1,6 @@
 # The builder reuses the runtime image so the virtualenv copied between stages always
 # matches its interpreter; uv itself is copied in as a standalone binary.
-ARG UV_IMAGE=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027
+ARG UV_IMAGE=ghcr.io/astral-sh/uv:0.13.16@sha256:492bbd8e3e2c99944a4c1d7b27710e89394d969552b744997797029223094c09
 ARG RUNTIME_IMAGE=docker.io/library/python:3.15.3-slim-trixie@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 
 FROM ${UV_IMAGE} AS uv
